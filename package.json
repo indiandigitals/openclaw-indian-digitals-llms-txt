@@ -1,0 +1,9 @@
+{
+  "name": "openclaw-indian-digitals-llms-txt",
+  "version": "1.0.0",
+  "description": "Generate an llms.txt file and AI crawler robots.txt directives for any website. Built by Indian Digitals.",
+  "type": "module",
+  "main": "./index.js",
+  "homepage": "https://indiandigitals.com",
+  "keywords": ["openclaw", "plugin", "llms-txt", "seo", "geo", "ai-search", "robots-txt"]
+}
