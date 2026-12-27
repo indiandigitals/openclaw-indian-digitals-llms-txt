@@ -1,0 +1,21 @@
+{
+  "id": "indian-digitals-llms-txt",
+  "name": "Indian Digitals llms.txt Generator",
+  "description": "Generate a clean llms.txt file and AI crawler robots.txt directives for any website so ChatGPT, Perplexity, Claude, and Google AI Overviews accurately understand and cite your brand.",
+  "version": "1.0.0",
+  "entry": "./index.js",
+  "contracts": {
+    "tools": ["generate_llms_txt"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "allowTraining": {
+        "type": "boolean",
+        "default": true,
+        "description": "Allow AI crawlers to index and cite the site."
+      }
+    }
+  }
+}
